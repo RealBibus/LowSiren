@@ -1,0 +1,147 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="using:LowSiren"
+        x:Class="LowSiren.MainWindow"
+        Width="340" Height="520"
+        CanResize="False"
+        SystemDecorations="None"
+        WindowStartupLocation="CenterScreen"
+        TransparencyLevelHint="AcrylicBlur,Blur,Transparent"
+        Background="Transparent"
+        Title="LowSiren">
+
+  <Border Name="Card" CornerRadius="28" ClipToBounds="True"
+          BorderBrush="#33FFFFFF" BorderThickness="1"
+          Opacity="1" RenderTransform="scale(1)">
+    <Border.Transitions>
+      <Transitions>
+        <DoubleTransition Property="Opacity" Duration="0:0:0.18"/>
+        <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.2"/>
+      </Transitions>
+    </Border.Transitions>
+
+    <Grid>
+      <ExperimentalAcrylicBorder IsHitTestVisible="False">
+        <ExperimentalAcrylicBorder.Material>
+          <ExperimentalAcrylicMaterial BackgroundSource="Digger"
+                                        TintColor="#090C11"
+                                        TintOpacity="0.78"
+                                        MaterialOpacity="0.72"
+                                        FallbackColor="#E6090C11"/>
+        </ExperimentalAcrylicBorder.Material>
+      </ExperimentalAcrylicBorder>
+
+      <Border Background="#5C070A0F" IsHitTestVisible="False"/>
+
+      <Grid RowDefinitions="Auto,Auto,Auto,Auto,*,Auto" Margin="22,18,22,18">
+
+        <!-- Header -->
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto">
+          <StackPanel Spacing="1">
+            <TextBlock Text="LowSiren" FontSize="16" FontWeight="SemiBold" Foreground="#F2F5FA"/>
+            <TextBlock Name="CpuNameText" FontSize="11" Foreground="#858FA0"
+                       TextTrimming="CharacterEllipsis" MaxWidth="240" HorizontalAlignment="Left">
+              <TextBlock.Transitions>
+                <Transitions>
+                  <DoubleTransition Property="Opacity" Duration="0:0:0.18"/>
+                </Transitions>
+              </TextBlock.Transitions>
+            </TextBlock>
+          </StackPanel>
+          <TextBlock Grid.Column="1" Text="TEMP" FontSize="10" FontWeight="SemiBold"
+                     LetterSpacing="2" Foreground="#7B8494" VerticalAlignment="Top" Margin="0,4,0,0"/>
+        </Grid>
+
+        <!-- Temperature ring -->
+        <Grid Grid.Row="1" Height="196" Margin="0,6,0,0">
+          <local:TempRing Name="Ring" Width="196" Height="196"
+                          HorizontalAlignment="Center" VerticalAlignment="Center"/>
+          <StackPanel Orientation="Horizontal" Spacing="2"
+                      HorizontalAlignment="Center" VerticalAlignment="Center"
+                      IsHitTestVisible="False">
+            <TextBlock Name="TempValue" Text="—"
+                       FontSize="54" FontWeight="SemiBold"
+                       Foreground="#9A9AA2" VerticalAlignment="Center"/>
+            <TextBlock Name="TempUnit" Text="°C"
+                       FontSize="19" FontWeight="Medium"
+                       Foreground="#9A9AA2" Margin="2,13,0,0"
+                       VerticalAlignment="Center"/>
+          </StackPanel>
+        </Grid>
+
+        <!-- Status -->
+        <Border Grid.Row="2" HorizontalAlignment="Center" Margin="0,6,0,0"
+                CornerRadius="999" Padding="12,6" Background="#1AFFFFFF">
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <Ellipse Name="StatusDot" Width="8" Height="8" Fill="#8A93A3" VerticalAlignment="Center"/>
+            <TextBlock Name="StatusText" Text="Запуск..." FontSize="12" Foreground="#DCE2EB" VerticalAlignment="Center">
+              <TextBlock.Transitions>
+                <Transitions>
+                  <DoubleTransition Property="Opacity" Duration="0:0:0.18"/>
+                </Transitions>
+              </TextBlock.Transitions>
+            </TextBlock>
+          </StackPanel>
+        </Border>
+
+        <!-- Details -->
+        <Border Grid.Row="3" Margin="0,12,0,0" CornerRadius="16"
+                Background="#14FFFFFF" BorderBrush="#16FFFFFF" BorderThickness="1"
+                Padding="14,10">
+          <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto,Auto,Auto" RowSpacing="7">
+            <TextBlock Text="Датчик" FontSize="12" Foreground="#8892A3"/>
+            <TextBlock Name="SensorText" Grid.Column="1" Text="—" FontSize="12"
+                       Foreground="#E7ECF4" TextAlignment="Right"
+                       TextTrimming="CharacterEllipsis" MaxWidth="200" HorizontalAlignment="Right">
+              <TextBlock.Transitions>
+                <Transitions>
+                  <DoubleTransition Property="Opacity" Duration="0:0:0.18"/>
+                </Transitions>
+              </TextBlock.Transitions>
+            </TextBlock>
+
+            <TextBlock Grid.Row="1" Text="Источник" FontSize="12" Foreground="#8892A3"/>
+            <TextBlock Name="SourceText" Grid.Row="1" Grid.Column="1" Text="—" FontSize="12"
+                       Foreground="#E7ECF4" TextAlignment="Right">
+              <TextBlock.Transitions>
+                <Transitions>
+                  <DoubleTransition Property="Opacity" Duration="0:0:0.18"/>
+                </Transitions>
+              </TextBlock.Transitions>
+            </TextBlock>
+
+            <TextBlock Grid.Row="2" Text="Обновлено" FontSize="12" Foreground="#8892A3"/>
+            <TextBlock Name="UpdatedText" Grid.Row="2" Grid.Column="1" Text="—" FontSize="12"
+                       Foreground="#E7ECF4" TextAlignment="Right"/>
+
+            <TextBlock Grid.Row="3" Text="Мин / Макс" FontSize="12" Foreground="#8892A3"/>
+            <TextBlock Name="RangeText" Grid.Row="3" Grid.Column="1" Text="—" FontSize="12"
+                       Foreground="#E7ECF4" TextAlignment="Right">
+              <TextBlock.Transitions>
+                <Transitions>
+                  <DoubleTransition Property="Opacity" Duration="0:0:0.18"/>
+                </Transitions>
+              </TextBlock.Transitions>
+            </TextBlock>
+          </Grid>
+        </Border>
+
+        <!-- Autostart -->
+        <Border Grid.Row="5" Margin="0,12,0,0" CornerRadius="16"
+                Background="#14FFFFFF" BorderBrush="#16FFFFFF" BorderThickness="1"
+                Padding="14,9">
+          <Grid ColumnDefinitions="*,Auto">
+            <StackPanel Spacing="1" VerticalAlignment="Center">
+              <TextBlock Text="Start with Windows" FontSize="13" Foreground="#E9EDF4"/>
+              <TextBlock Text="Запуск в трее при входе" FontSize="11" Foreground="#7E8898"/>
+            </StackPanel>
+            <Border Grid.Column="1" Background="Transparent" Padding="4" Cursor="Hand"
+                    VerticalAlignment="Center" PointerPressed="OnAutostartTogglePressed">
+              <local:TogglePill Name="AutostartToggle" Width="46" Height="26"/>
+            </Border>
+          </Grid>
+        </Border>
+      </Grid>
+    </Grid>
+  </Border>
+</Window>
