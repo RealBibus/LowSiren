@@ -1,21 +1,38 @@
-MIT License
+RealBibus Source-Available License 1.0
 
 Copyright (c) 2026 RealBibus
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license applies to the original source code and documentation in this repository (the "Software"). Third-party dependencies and assets remain under their own licenses.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Non-commercial use
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Subject to this license, RealBibus grants you a non-exclusive right to use, copy, modify, merge, publish, and distribute the Software for non-commercial purposes, provided that:
+
+- you credit RealBibus and the original project in a reasonable manner;
+- you retain the copyright notice and a copy of this license in all copies or substantial portions of the Software; and
+- you do not charge for the Software or derive revenue from it, directly or indirectly.
+
+2. Commercial use
+
+Commercial use, including selling, monetizing, or otherwise deriving revenue from the Software or a derivative work, requires RealBibus's prior written consent. The consent must specify:
+
+- the revenue share, which must be between 2% and 5% of the gross revenue directly attributable to the commercial use of the Software or derivative work; and
+- the payment and reporting terms.
+
+Gross revenue means amounts received before expenses, excluding taxes and refunds. No commercial use is permitted until the written agreement is reached. To request commercial terms, contact RealBibus through the original project repository.
+
+3. Attribution
+
+All copies and derivative works must include a visible credit to "RealBibus" and a link to the original project or this repository. The credit must not imply endorsement by RealBibus.
+
+4. Restrictions
+
+You may not remove or alter copyright or license notices, misrepresent the Software as your own, or grant rights that conflict with this license.
+
+5. Third-party components
+
+Third-party libraries, assets, and tools included with the Software remain under their respective licenses. This license does not replace those terms.
+
+6. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL REALBIBUS OR ITS CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
