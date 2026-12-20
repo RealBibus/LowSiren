@@ -1,5 +1,9 @@
 # LowSiren
 
+[![GitHub](https://img.shields.io/badge/GitHub-RealBibus%2FLowSiren-181717?logo=github)](https://github.com/RealBibus/LowSiren)
+[![Maintained](https://img.shields.io/badge/Maintained-bug%20fixes%20%26%20critical%20patches-yellow)](https://github.com/RealBibus/LowSiren)
+[![Windows / Native C++](https://img.shields.io/badge/Windows%20%2F%20Native%20C%2B%2B-00599C?logo=windows&logoColor=white)](https://github.com/RealBibus/LowSiren)
+
 A tiny native Windows app for the **Upsiren Walrus Assassin 90 / 120** cooler. It shows the real
 Intel CPU package temperature, drives the cooler's display over USB HID, and lives in the tray.
 
@@ -73,3 +77,7 @@ The `.cs`/`.axaml` files in the project root are the earlier .NET/Avalonia proto
 longer used. `publish\` contains only `LowSiren.exe` and `WinRing0x64.sys`.
 
 Set `LOWSIREN_DEBUG=1` to write `%TEMP%\LowSiren-native.log`.
+
+---
+
+Maintained - bug fixes and critical patches only.
